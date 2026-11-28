@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Las cuatro técnicas que encuentran a los interesados que nadie tenía en mente](http://blog.soterramirez.dev/2026/11/las-cuatro-tecnicas-que-encuentran-los.html)
 - [Seis tendencias en operaciones, y las tres que no lo son](http://blog.soterramirez.dev/2026/11/seis-tendencias-en-operaciones-y-las.html)
 - [Aunque traigas calcomanía vigente, te pueden revisar en carretera &lpar;NOM-068&rpar;](http://blog.soterramirez.dev/2026/11/aunque-traigas-calcomania-vigente-te.html)
 - [Adquisiciones: hacer o comprar](http://blog.soterramirez.dev/2026/11/adquisiciones-hacer-o-comprar.html)
 - [Estimar sin documentación es opinar con números](http://blog.soterramirez.dev/2026/11/estimar-sin-documentacion-es-opinar-con.html)
-- [¿Te cobraron doble en la caseta? Así lo reclamas ante CAPUFE &lpar;IAVE&rpar;](http://blog.soterramirez.dev/2026/11/te-cobraron-doble-en-la-caseta-asi-lo.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
