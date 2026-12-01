@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Verificación de humo: la segunda vence el 31 de diciembre](http://blog.soterramirez.dev/2026/11/verificacion-de-humo-la-segunda-vence.html)
+- [Propietarios del riesgo: un registro sin nombres propios no vigila nada](http://blog.soterramirez.dev/2026/11/propietarios-del-riesgo-un-registro-sin.html)
+- [¿Cuál es la causa que más se repite en los choques de camiones de carga?](http://blog.soterramirez.dev/2026/11/cual-es-la-causa-que-mas-se-repite-en.html)
 - [Las cinco fuentes del poder, y las dos que puedes construir tú](http://blog.soterramirez.dev/2026/11/las-cinco-fuentes-del-poder-y-las-dos.html)
 - [Lo que revisé del DOF esta semana &lpar;23 al 27 de noviembre&rpar;](http://blog.soterramirez.dev/2026/11/lo-que-revise-del-dof-esta-semana-23-al.html)
-- [Las cuatro técnicas que encuentran a los interesados que nadie tenía en mente](http://blog.soterramirez.dev/2026/11/las-cuatro-tecnicas-que-encuentran-los.html)
-- [Seis tendencias en operaciones, y las tres que no lo son](http://blog.soterramirez.dev/2026/11/seis-tendencias-en-operaciones-y-las.html)
-- [Aunque traigas calcomanía vigente, te pueden revisar en carretera &lpar;NOM-068&rpar;](http://blog.soterramirez.dev/2026/11/aunque-traigas-calcomania-vigente-te.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
