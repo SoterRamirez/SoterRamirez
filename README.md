@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [¿Humo azul o blanco? Te rechazan antes de medir la opacidad](http://blog.soterramirez.dev/2026/12/humo-azul-o-blanco-te-rechazan-antes-de.html)
+- [Qué es una estrategia &lpar;y las cuatro cosas que se confunden con ella&rpar;](http://blog.soterramirez.dev/2026/12/que-es-una-estrategia-y-las-cuatro.html)
 - [Verificación de humo: la segunda vence el 31 de diciembre](http://blog.soterramirez.dev/2026/11/verificacion-de-humo-la-segunda-vence.html)
 - [Propietarios del riesgo: un registro sin nombres propios no vigila nada](http://blog.soterramirez.dev/2026/11/propietarios-del-riesgo-un-registro-sin.html)
 - [¿Cuál es la causa que más se repite en los choques de camiones de carga?](http://blog.soterramirez.dev/2026/11/cual-es-la-causa-que-mas-se-repite-en.html)
-- [Las cinco fuentes del poder, y las dos que puedes construir tú](http://blog.soterramirez.dev/2026/11/las-cinco-fuentes-del-poder-y-las-dos.html)
-- [Lo que revisé del DOF esta semana &lpar;23 al 27 de noviembre&rpar;](http://blog.soterramirez.dev/2026/11/lo-que-revise-del-dof-esta-semana-23-al.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
