@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [«Llevar un proyecto» son tres servicios distintos](http://blog.soterramirez.dev/2026/12/llevar-un-proyecto-son-tres-servicios.html)
+- [Verificación físico-mecánica: lo que dice la NOM-068](http://blog.soterramirez.dev/2026/12/verificacion-fisico-mecanica-lo-que.html)
+- [Cuatro enfoques para dirigir un equipo, y la trampa de delegar de boquilla](http://blog.soterramirez.dev/2026/12/cuatro-enfoques-para-dirigir-un-equipo.html)
 - [¿Humo azul o blanco? Te rechazan antes de medir la opacidad](http://blog.soterramirez.dev/2026/12/humo-azul-o-blanco-te-rechazan-antes-de.html)
 - [Qué es una estrategia &lpar;y las cuatro cosas que se confunden con ella&rpar;](http://blog.soterramirez.dev/2026/12/que-es-una-estrategia-y-las-cuatro.html)
-- [Verificación de humo: la segunda vence el 31 de diciembre](http://blog.soterramirez.dev/2026/11/verificacion-de-humo-la-segunda-vence.html)
-- [Propietarios del riesgo: un registro sin nombres propios no vigila nada](http://blog.soterramirez.dev/2026/11/propietarios-del-riesgo-un-registro-sin.html)
-- [¿Cuál es la causa que más se repite en los choques de camiones de carga?](http://blog.soterramirez.dev/2026/11/cual-es-la-causa-que-mas-se-repite-en.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
