@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Administración de programas: tres fases y el componente que siempre falta](http://blog.soterramirez.dev/2026/12/administracion-de-programas-tres-fases.html)
+- [Con niebla, granizo o hielo, el articulado no circula &lpar;art. 102&rpar;](http://blog.soterramirez.dev/2026/12/con-niebla-granizo-o-hielo-el.html)
 - [«Llevar un proyecto» son tres servicios distintos](http://blog.soterramirez.dev/2026/12/llevar-un-proyecto-son-tres-servicios.html)
 - [Verificación físico-mecánica: lo que dice la NOM-068](http://blog.soterramirez.dev/2026/12/verificacion-fisico-mecanica-lo-que.html)
 - [Cuatro enfoques para dirigir un equipo, y la trampa de delegar de boquilla](http://blog.soterramirez.dev/2026/12/cuatro-enfoques-para-dirigir-un-equipo.html)
-- [¿Humo azul o blanco? Te rechazan antes de medir la opacidad](http://blog.soterramirez.dev/2026/12/humo-azul-o-blanco-te-rechazan-antes-de.html)
-- [Qué es una estrategia &lpar;y las cuatro cosas que se confunden con ella&rpar;](http://blog.soterramirez.dev/2026/12/que-es-una-estrategia-y-las-cuatro.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
