@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [El documento de requerimientos: el único que se lee en voz alta cuando hay desacuerdo](http://blog.soterramirez.dev/2026/12/el-documento-de-requerimientos-el-unico.html)
+- [¿El tráiler puede usar la Línea Exprés? No: es solo para vehículos T1](http://blog.soterramirez.dev/2026/12/el-trailer-puede-usar-la-linea-expres.html)
 - [Cuando el problema no es el plan: tácticas para una gobernanza rota](http://blog.soterramirez.dev/2026/12/cuando-el-problema-no-es-el-plan.html)
 - [Administración de programas: tres fases y el componente que siempre falta](http://blog.soterramirez.dev/2026/12/administracion-de-programas-tres-fases.html)
 - [Con niebla, granizo o hielo, el articulado no circula &lpar;art. 102&rpar;](http://blog.soterramirez.dev/2026/12/con-niebla-granizo-o-hielo-el.html)
-- [«Llevar un proyecto» son tres servicios distintos](http://blog.soterramirez.dev/2026/12/llevar-un-proyecto-son-tres-servicios.html)
-- [Verificación físico-mecánica: lo que dice la NOM-068](http://blog.soterramirez.dev/2026/12/verificacion-fisico-mecanica-lo-que.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
