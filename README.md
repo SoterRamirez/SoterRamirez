@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [¿Manejas pipa de gas L.P.? Lo que te pide la NOM-EM-008-ASEA-2026](http://blog.soterramirez.dev/2026/12/manejas-pipa-de-gas-lp-lo-que-te-pide.html)
+- [Los tres entregables de la recolección, y el que casi nadie construye](http://blog.soterramirez.dev/2026/12/los-tres-entregables-de-la-recoleccion.html)
+- [¿Cuántos choques hubo en la carretera 57 en 2024?](http://blog.soterramirez.dev/2026/12/cuantos-choques-hubo-en-la-carretera-57.html)
 - [El documento de requerimientos: el único que se lee en voz alta cuando hay desacuerdo](http://blog.soterramirez.dev/2026/12/el-documento-de-requerimientos-el-unico.html)
 - [¿El tráiler puede usar la Línea Exprés? No: es solo para vehículos T1](http://blog.soterramirez.dev/2026/12/el-trailer-puede-usar-la-linea-expres.html)
-- [Cuando el problema no es el plan: tácticas para una gobernanza rota](http://blog.soterramirez.dev/2026/12/cuando-el-problema-no-es-el-plan.html)
-- [Administración de programas: tres fases y el componente que siempre falta](http://blog.soterramirez.dev/2026/12/administracion-de-programas-tres-fases.html)
-- [Con niebla, granizo o hielo, el articulado no circula &lpar;art. 102&rpar;](http://blog.soterramirez.dev/2026/12/con-niebla-granizo-o-hielo-el.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
