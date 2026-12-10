@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Arquitectura de negocio: veinte filas que evitan construir lo mismo dos veces](http://blog.soterramirez.dev/2026/12/arquitectura-de-negocio-veinte-filas.html)
 - [Cuatro técnicas de estimación sobre el mismo caso, con números](http://blog.soterramirez.dev/2026/12/cuatro-tecnicas-de-estimacion-sobre-el.html)
 - [¿Manejas pipa de gas L.P.? Lo que te pide la NOM-EM-008-ASEA-2026](http://blog.soterramirez.dev/2026/12/manejas-pipa-de-gas-lp-lo-que-te-pide.html)
 - [Los tres entregables de la recolección, y el que casi nadie construye](http://blog.soterramirez.dev/2026/12/los-tres-entregables-de-la-recoleccion.html)
 - [¿Cuántos choques hubo en la carretera 57 en 2024?](http://blog.soterramirez.dev/2026/12/cuantos-choques-hubo-en-la-carretera-57.html)
-- [El documento de requerimientos: el único que se lee en voz alta cuando hay desacuerdo](http://blog.soterramirez.dev/2026/12/el-documento-de-requerimientos-el-unico.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
