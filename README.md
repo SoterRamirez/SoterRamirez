@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Cinco avisos de la semana: fin del Mes del Apto, licencia en un solo trámite, CoDi en Tepotzotlán, permiso del full y grúas que no circulan](http://blog.soterramirez.dev/2026/12/cuatro-avisos-de-la-semana-fin-del-mes.html)
+- [Influir e inspirar: por qué los incentivos obvios son los que peor funcionan](http://blog.soterramirez.dev/2026/12/influir-e-inspirar-por-que-los.html)
 - [Analizar interesados: la matriz no basta, falta la postura](http://blog.soterramirez.dev/2026/12/analizar-interesados-la-matriz-no-basta.html)
 - [Arquitectura de negocio: veinte filas que evitan construir lo mismo dos veces](http://blog.soterramirez.dev/2026/12/arquitectura-de-negocio-veinte-filas.html)
 - [Cuatro técnicas de estimación sobre el mismo caso, con números](http://blog.soterramirez.dev/2026/12/cuatro-tecnicas-de-estimacion-sobre-el.html)
-- [¿Manejas pipa de gas L.P.? Lo que te pide la NOM-EM-008-ASEA-2026](http://blog.soterramirez.dev/2026/12/manejas-pipa-de-gas-lp-lo-que-te-pide.html)
-- [Los tres entregables de la recolección, y el que casi nadie construye](http://blog.soterramirez.dev/2026/12/los-tres-entregables-de-la-recoleccion.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
