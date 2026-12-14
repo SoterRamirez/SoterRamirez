@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Misión, visión y valores: cómo escribirlos para que sirvan a la hora de decidir](http://blog.soterramirez.dev/2026/12/mision-vision-y-valores-como.html)
 - [Los tres procesos de calidad: por qué encontrar defectos no evita producirlos](http://blog.soterramirez.dev/2026/12/los-tres-procesos-de-calidad-por-que.html)
 - [Cinco avisos de la semana: fin del Mes del Apto, licencia en un solo trámite, CoDi en Tepotzotlán, permiso del full y grúas que no circulan](http://blog.soterramirez.dev/2026/12/cuatro-avisos-de-la-semana-fin-del-mes.html)
 - [Influir e inspirar: por qué los incentivos obvios son los que peor funcionan](http://blog.soterramirez.dev/2026/12/influir-e-inspirar-por-que-los.html)
 - [Analizar interesados: la matriz no basta, falta la postura](http://blog.soterramirez.dev/2026/12/analizar-interesados-la-matriz-no-basta.html)
-- [Arquitectura de negocio: veinte filas que evitan construir lo mismo dos veces](http://blog.soterramirez.dev/2026/12/arquitectura-de-negocio-veinte-filas.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
