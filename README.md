@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Visión holística: lo que ningún proyecto puede ver desde dentro](http://blog.soterramirez.dev/2026/12/vision-holistica-lo-que-ningun-proyecto.html)
 - [Diagnosticar la cultura: en qué idioma tiene que ir escrita tu propuesta](http://blog.soterramirez.dev/2026/12/diagnosticar-la-cultura-en-que-idioma.html)
 - [Administrar un equipo: las cuatro funciones y los dos momentos que nadie presupuesta](http://blog.soterramirez.dev/2026/12/administrar-un-equipo-las-cuatro.html)
 - [Misión, visión y valores: cómo escribirlos para que sirvan a la hora de decidir](http://blog.soterramirez.dev/2026/12/mision-vision-y-valores-como.html)
 - [Los tres procesos de calidad: por qué encontrar defectos no evita producirlos](http://blog.soterramirez.dev/2026/12/los-tres-procesos-de-calidad-por-que.html)
-- [Cinco avisos de la semana: fin del Mes del Apto, licencia en un solo trámite, CoDi en Tepotzotlán, permiso del full y grúas que no circulan](http://blog.soterramirez.dev/2026/12/cuatro-avisos-de-la-semana-fin-del-mes.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
