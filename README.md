@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Identificar la configuración: si tuvieras que reproducir la última entrega, ¿podrías?](http://blog.soterramirez.dev/2026/12/identificar-la-configuracion-si.html)
 - [Analizar un proyecto en problemas sin convertirlo en un juicio](http://blog.soterramirez.dev/2026/12/analizar-un-proyecto-en-problemas-sin.html)
 - [Visión holística: lo que ningún proyecto puede ver desde dentro](http://blog.soterramirez.dev/2026/12/vision-holistica-lo-que-ningun-proyecto.html)
 - [Diagnosticar la cultura: en qué idioma tiene que ir escrita tu propuesta](http://blog.soterramirez.dev/2026/12/diagnosticar-la-cultura-en-que-idioma.html)
 - [Administrar un equipo: las cuatro funciones y los dos momentos que nadie presupuesta](http://blog.soterramirez.dev/2026/12/administrar-un-equipo-las-cuatro.html)
-- [Misión, visión y valores: cómo escribirlos para que sirvan a la hora de decidir](http://blog.soterramirez.dev/2026/12/mision-vision-y-valores-como.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
