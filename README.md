@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Subordinados y seguidores: a unos les exiges, de los otros recibes](http://blog.soterramirez.dev/2026/12/subordinados-y-seguidores-unos-les.html)
 - [La red de interesados: por qué convencer a quien manda a veces no basta](http://blog.soterramirez.dev/2026/12/la-red-de-interesados-por-que-convencer.html)
 - [Decisiones que se repiten: conviértelas en regla o las tomarás cuarenta veces](http://blog.soterramirez.dev/2026/12/decisiones-que-se-repiten-conviertelas.html)
 - [Estimación análoga: rápida, barata y sistemáticamente optimista](http://blog.soterramirez.dev/2026/12/estimacion-analoga-rapida-barata-y.html)
 - [Las seis formas de escribir un requisito ambiguo](http://blog.soterramirez.dev/2026/12/las-seis-formas-de-escribir-un.html)
-- [Identificar la configuración: si tuvieras que reproducir la última entrega, ¿podrías?](http://blog.soterramirez.dev/2026/12/identificar-la-configuracion-si.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
