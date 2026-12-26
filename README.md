@@ -43,11 +43,11 @@ Ingeniero en sistemas y maestro en Dirección de Proyectos. Construyo software p
 ### Lo último del blog
 
 <!-- BLOG-POST-LIST:START -->
+- [La contradependencia: cuando el equipo empieza a discutir es buena señal](http://blog.soterramirez.dev/2026/12/la-contradependencia-cuando-el-equipo.html)
 - [Pensamiento estratégico: qué hace exactamente quien lo tiene](http://blog.soterramirez.dev/2026/12/pensamiento-estrategico-que-hace.html)
 - [Planificar la calidad: cuándo sabremos si esto va bien](http://blog.soterramirez.dev/2026/12/planificar-la-calidad-cuando-sabremos.html)
 - [Subordinados y seguidores: a unos les exiges, de los otros recibes](http://blog.soterramirez.dev/2026/12/subordinados-y-seguidores-unos-les.html)
 - [La red de interesados: por qué convencer a quien manda a veces no basta](http://blog.soterramirez.dev/2026/12/la-red-de-interesados-por-que-convencer.html)
-- [Decisiones que se repiten: conviértelas en regla o las tomarás cuarenta veces](http://blog.soterramirez.dev/2026/12/decisiones-que-se-repiten-conviertelas.html)
 <!-- BLOG-POST-LIST:END -->
 
 ### Con qué trabajo
